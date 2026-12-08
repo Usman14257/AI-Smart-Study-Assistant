@@ -1,0 +1,9 @@
+.env
+venv/
+buildozer-env/
+__pycache__/
+*.pyc
+*.db
+bin/
+.buildozer/
+ai_engine_backup.pyv
